@@ -1,0 +1,6 @@
+id=peridot_fp_pay_unblock
+name=Peridot FP Pay Unblock
+version=2.3
+versionCode=5
+author=nz
+description=ColorOS 移植包指纹支付修复：bind mount 桥接 ifaamanager.jar（KSU overlay 对 app 不可见）+ IFAAService + mlipayd
